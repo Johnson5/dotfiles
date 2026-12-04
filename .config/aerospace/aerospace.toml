@@ -237,6 +237,10 @@ on-mode-changed = []
     run = 'layout floating'
 
 [[on-window-detected]]
+    if.app-id = 'org.keepassxc.keepassxc'
+    run = 'layout floating'
+
+[[on-window-detected]]
     if.app-id = 'com.microsoft.Outlook'
     run = 'move-node-to-workspace M'
 
